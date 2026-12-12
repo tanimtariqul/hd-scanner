@@ -17,6 +17,9 @@ A document scanner that runs entirely in the browser. Nothing is uploaded: every
 - **ID card mode:** puts the front and back of a card on one A4 page at real card size
 - **Watermark:** adds your text to every page when you save
 - **Export:** share the PDF straight to WhatsApp, Mail or Files, or save a PDF (fit to image, A4, Letter or Legal; 3 quality levels; optional password), JPG, PNG, or all pages as one long image
+- **Files:** folders, a Signed documents folder, search by name or by OCR text, sort, grid or list view, and multi-select to share, merge, move or delete
+- **Import:** PDFs (each page becomes a scan page) and images
+- **Me:** default filter, auto capture and batch settings, PDF defaults, storage protection, and backup or restore of every document
 - **Library:** documents save automatically in your browser
 
 ## Install on iPhone
